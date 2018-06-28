@@ -168,7 +168,7 @@ git checkout patches-l4t-r28.2
 git checkout -b patches-l4t-r28.2-cti
 fixlayout.sh ${PWD}
 ```
-Then push the changes.
+Then verify the merge and push the changes.
 
 # Issues
 * the cards connected on mPCIe port are not detected. 
